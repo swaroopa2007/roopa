@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Save A Life - Blood Donation</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="logo-container">
+  <svg width="400" height="200" viewBox="0 0 400 200" xmlns="http://www.w3.org/2000/svg">
+    <path d="M80 120 C140 60, 180 60, 200 100" stroke="#27ae60" stroke-width="3" fill="transparent" marker-end="url(#arrowhead)"/>
+    <path d="M320 120 C260 60, 220 60, 200 100" stroke="#2980b9" stroke-width="3" fill="transparent" marker-end="url(#arrowhead)"/>
+    <defs>
+      <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="0" refY="3.5" orient="auto">
+        <polygon points="0 0, 10 3.5, 0 7" fill="#2c3e50"/>
+      </marker>
+    </defs>
+    <path d="M200 120 
+             C120 60, 160 10, 200 50
+             C240 10, 280 60, 200 120Z"
+          fill="#e74c3c"/>
+    <path d="M200 40 
+             C192 70, 208 70, 200 40Z"
+          fill="white"/>
+    <text x="80" y="115" font-size="18" font-family="Verdana, Arial, sans-serif" text-anchor="middle" fill="#27ae60">
+      Donor
+    </text>
+    <text x="320" y="115" font-size="18" font-family="Verdana, Arial, sans-serif" text-anchor="middle" fill="#2980b9">
+      Needer
+    </text>
+    <text x="200" y="190" font-size="24" font-family="Verdana, Arial, sans-serif" text-anchor="middle" fill="#e74c3c">
+      SAVE A LIFE
+    </text>
+  </svg>
+</div>
+<div class="button-container">
+  <button onclick="showDonorForm()">Ready To Donate</button>
+  <button onclick="showNeederForm()">I Need Blood</button>
+</div>
+<div class="container 1" id="donor-form">
+  <h2>Blood Donor Form</h2>
+  <form id="donor-form-data" onsubmit="submitDonor(event)">
+    <label>Name</label>
+    <input type="text" id="donor-name" placehplder="Enter Name " required>
+    <label>Donor Age</label>
+    <input type="number" id="donor-age" placeholder =" Donor Age" required>
+    <label>Donor Address</label>
+    <textarea id="donor-address" rows="3" placeholder="Address" required></textarea>
+    <label> Donor contact no</label>
+    <input type="tel" id="donor-phone" placeholder="10 digits" pattern="[0-9]{10}" required>
+    <label> Donor Blood Group</label>
+    <select id="donor-blood" required>
+      <option value="">Select</option>
+      <option>A+</option><option>B+</option><option>O+</option><option>AB+</option>
+      <option>A-</option><option>B-</option><option>O-</option><option>AB-</option>
+    </select>
+    <label>Payment Mode</label>
+    <select id="donor-payment">
+      <option value="">Select</option>
+      <option>Phone Pay</option>
+      <option>Cash</option>
+    </select>
+    <button type="submit">Donate</button>
+    <button type="clear">Clear form</button
+  </form>
+  <p id="donor-msg"></p>
+</div>
+<div class="container 2" id="needer-form">
+  <h2>Blood Needer Form</h2>
+  <form id="needer-form-data" onsubmit="submitNeeder(event)">
+    <label>Name</label>
+    <input type="text" id="needer-name"  placehplder="Enter Name " required>
+    <label> Needer Age</label>
+    <input type="number" id="needer-age"  placeholder ="Age" required>
+    <label> Needer Address</label>
+    <textarea id="needer-address" rows="3" placeholder="Address" required></textarea>
+    <label> Needer Phone</label>
+    <input type="tel" id="needer-phone" placeholder="10 digits" pattern="[0-9]{10}" required>
+    <label> Required Blood Group</label>
+    <select id="needer-blood" required>
+      <option value="">Select</option>
+      <option>A+</option><option>B+</option><option>O+</option><option>AB+</option>
+      <option>A-</option><option>B-</option><option>O-</option><option>AB-</option>
+    </select>
+    <label>Payment Mode</label>
+    <select id="needer-payment">
+      <option value="">Select</option>
+      <option>Phone Pay</option>
+      <option>Cash</option>
+    </select>
+    <button type="submit">Request Blood</button>
+    <button type="clear">Clear</button
+  </form>
+  <p id="needer-msg"></p>
+</div>
+<div class="container" id="donor-dataset">
+  <h2>Available Donors</h2>
+  <table id="dataset-table">
+    <thead>
+      <tr>
+        <th>Name</th><th>Age</th><th>Address</th><th>Phone</th><th>Blood Group</th><th>Payment Mode</th>
+      </tr>
+    </thead>
+    <tbody id="dataset-body"></tbody>
+  </table>
+</div>
+<div class="tips-container">
+  <h3>Health Tips</h3>
+  <ul>
+    <li>Eat iron-rich foods (spinach, beans, red meat)</li>
+    <li>Stay hydrated</li>
+    <li>Include Vitamin C (oranges, tomatoes)</li>
+    <li>Get proper sleep and exercise regularly</li>
+  </ul>
+</div>
+<script src="script.js"></script>
+</body>
+</html>

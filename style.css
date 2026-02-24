@@ -1,0 +1,108 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: lightcoral;
+  text-align: center;
+  color: burlywood;
+}
+
+.logo-container {
+  margin-top: 20px;
+}
+
+h1, h2, h3 {
+  margin: 10px 0;
+}
+
+.button-container button {
+  margin: 10px;
+  padding: 12px 25px;
+  font-size: 16px;
+  border-radius: 5px;
+  border: none;
+  cursor: pointer;
+  background-color: #e74c3c;
+  color: white;
+  transition: 0.3s;
+}
+
+.button-container button:hover {
+  background-color: #c0392b;
+}
+
+.container 1 {
+  display: none;
+  width: 60%;
+  margin: 20px auto;
+  padding: 20px;
+  background:purple;
+  border-radius: 10px;
+  text-align: left;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+.container 2 {
+  display: none;
+  width: 60%;
+  margin: 20px auto;
+  padding: 20px;
+  background: blue;
+  border-radius: 10px;
+  text-align: left;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+form label {
+  display: block;
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+form input, form textarea, form select {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+form button[type="submit"] {
+  margin-top: 15px;
+  background-color: #27ae60;
+  color: white;
+  font-weight: bold;
+}
+
+form button[type="submit"]:hover {
+  background-color: #1e8449;
+}
+
+#dataset-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: yellowgreen;
+  margin-top: 10px;
+}
+
+#dataset-table th, #dataset-table td {
+  border: 1px solid #ccc;
+  padding: 8px;
+}
+#dataset-table tr {
+  transition: 0.3s ease;
+}
+
+
+.tips-container {
+  width: 60%;
+  margin: 20px auto;
+  padding: 20px;
+  background: green;
+  border-radius: 10px;
+  text-align: left;
+}
+
+#donor-msg, #needer-msg {
+  font-weight: bold;
+  color: #e67e22;
+  margin-top: 10px;
+}
